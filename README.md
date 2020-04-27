@@ -15,3 +15,14 @@ BanCars is a data visualization application that maps motor vehicle collisions i
 ## Wireframes
 
 ![Wireframe of BanCars](https://i.imgur.com/6fYFP11.png)
+
+## Technology
+* JavaScript
+* D3
+
+## Timeline
+* Monday - finish reading D3 docs, create project skeleton
+* Tuesday - hook up SODA
+* Wednesday - have working site
+* Thursday - CSS
+* Friday - CSS
