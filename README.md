@@ -14,4 +14,4 @@ BanCars is a data visualization application that maps motor vehicle collisions i
 
 ## Wireframes
 
-![Wireframe of BanCars](https://wireframe.cc/pro/pp/3d91065c0337591)
+![Wireframe of BanCars](https://imgur.com/ZqQMk02)
